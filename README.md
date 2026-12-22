@@ -1,92 +1,79 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Miguel-Wanzeler/JungleGG/main/frontend/assets/logo.svg" width="110" alt="JungleGG">
+<img src="banner.svg" width="100%" alt="Miguel Wanzeler — desenvolvedor Python e dados" />
 
-# Olá, eu sou Miguel Wanzeler 👋
+### Do bruto ao refinado ✦
 
-### Desenvolvedor Python • Criador do JungleGG • Aprendizado contínuo
+**Eu tiro ideias do papel e coloco produto no ar** — APIs, dashboards e automações em Python, do dado bruto à tela que a pessoa usa.
 
-Atualmente desenvolvo projetos web, automações e soluções de análise de dados.
-Meu principal projeto é o **JungleGG**, uma plataforma de estatísticas para League of Legends.
+📍 Rio de Janeiro, RJ &nbsp;·&nbsp; 🎓 Ciência da Computação na Estácio (2024–2027) &nbsp;·&nbsp; 🔎 Buscando estágio em tecnologia e dados
 
-<a href="https://web-production-36833dbf.up.railway.app">
-  <img src="https://img.shields.io/badge/Acessar%20JungleGG-Entrar-3b82f6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar JungleGG">
-</a>
-
-</div>
-
----
-
-## 🛠️ Tecnologias
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=1a1a1a)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-Ver%20site-B9542A?style=for-the-badge&logo=googlechrome&logoColor=F7ECD7&labelColor=0A0A0A)](https://miguel-wanzeler.github.io/meu_portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Miguel%20Wanzeler-5F6238?style=for-the-badge&logo=linkedin&logoColor=F7ECD7&labelColor=0A0A0A)](https://www.linkedin.com/in/miguel-wanzeler/)
+[![E-mail](https://img.shields.io/badge/E--mail-Contato-E7C48C?style=for-the-badge&logo=gmail&logoColor=0A0A0A&labelColor=0A0A0A)](mailto:contatomiguelwanzeler@gmail.com)
 
 </div>
 
 ---
 
-## 🎮 Projeto em destaque
+## ✦ Projetos no ar
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| 🎮 [**JungleGG**](https://web-production-36833dbf.up.railway.app/) | Estatísticas de League of Legends para selva e suporte: campeões, builds, runas, matchups, rotas de clear e mapa de presença, com dados reais da Riot API | Python · FastAPI |
+| 🃏 [**Cartas Pocket**](https://web-production-29ee2627.up.railway.app) | Coleção de cartas físicas de Pokémon TCG: catálogo, preço de referência, wishlist, fichário compartilhável e trocas entre colecionadores, com plano Premium | Python · FastAPI · Mercado Pago |
+| ⚔️ [**PokeGG**](https://pokegg-production.up.railway.app) | Meta e counter de Pokémon Champions: tipos, fraquezas, guia rápido e montador de time | Python · FastAPI |
+
+Código aberto: [JungleGG](https://github.com/Miguel-Wanzeler/JungleGG) · [Cartas Pocket](https://github.com/Miguel-Wanzeler/cartas-pocket) · [PokeGG](https://github.com/Miguel-Wanzeler/pokegg) · [Portfólio](https://github.com/Miguel-Wanzeler/meu_portfolio)
+
+---
+
+## ✦ Trajetória
+
+- 🏭 **TechnipFMC** — Jovem Aprendiz de Mecânica Industrial (jul/2025 – dez/2026): automações e apps internos com Power Apps, Power BI, Python e SQL.
+- 🏆 **3º lugar no Power Platform Hackathon 2026** da TechnipFMC, em dupla com Joais Felix.
+- 🎓 **Estácio** — Ciência da Computação, 2024–2027, CR 8,2.
+- 🔧 **SENAI** — Técnico em Mecânica Industrial concluído. Da indústria aprendi a medir, automatizar o repetitivo e só chamar de pronto quando funciona.
+- 🎯 Agora: estágio em tecnologia e dados. No longo prazo, **cibersegurança**.
+
+---
+
+## ✦ Caixa de ferramentas
 
 <div align="center">
 
-<a href="https://web-production-36833dbf.up.railway.app">
-  <img src="https://opengraph.githubassets.com/1/Miguel-Wanzeler/JungleGG" width="900" alt="JungleGG">
-</a>
+![Python](https://img.shields.io/badge/Python-0A0A0A?style=for-the-badge&logo=python&logoColor=E7C48C)
+![FastAPI](https://img.shields.io/badge/FastAPI-0A0A0A?style=for-the-badge&logo=fastapi&logoColor=C66233)
+![SQL](https://img.shields.io/badge/SQL-0A0A0A?style=for-the-badge&logo=mysql&logoColor=F7ECD7)
+![Power BI](https://img.shields.io/badge/Power%20BI-0A0A0A?style=for-the-badge&logo=powerbi&logoColor=E7C48C)
+![Power Apps](https://img.shields.io/badge/Power%20Apps-0A0A0A?style=for-the-badge&logo=powerapps&logoColor=C66233)
+![HTML5](https://img.shields.io/badge/HTML5-0A0A0A?style=for-the-badge&logo=html5&logoColor=C66233)
+![CSS3](https://img.shields.io/badge/CSS3-0A0A0A?style=for-the-badge&logo=css3&logoColor=F7ECD7)
+![JavaScript](https://img.shields.io/badge/JavaScript-0A0A0A?style=for-the-badge&logo=javascript&logoColor=E7C48C)
+![Git](https://img.shields.io/badge/Git-0A0A0A?style=for-the-badge&logo=git&logoColor=C66233)
+![GitHub](https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=F7ECD7)
 
 </div>
 
-### JungleGG
-
-Plataforma web com estatísticas reais da rota da selva no League of Legends:
-
-- Campeões mais escolhidos e banidos
-- Taxa de vitória
-- Builds e runas observadas
-- Patch inicial até os 10 minutos
-- Rotas de clear
-- Confrontos favoráveis e desfavoráveis
-- Mapa de presença
-
-🔗 [Acessar o site](https://web-production-36833dbf.up.railway.app)  
-💻 [Ver código no GitHub](https://github.com/Miguel-Wanzeler/JungleGG)
-
 ---
 
-## 📊 GitHub
+## ✦ GitHub em números
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Miguel-Wanzeler&show_icons=true&theme=tokyonight&hide_border=true">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Miguel-Wanzeler&layout=compact&theme=tokyonight&hide_border=true">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Miguel-Wanzeler&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=C66233&text_color=F7ECD7&icon_color=E7C48C" alt="Estatísticas do GitHub de Miguel Wanzeler" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Miguel-Wanzeler&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=C66233&text_color=F7ECD7" alt="Linguagens mais usadas" />
 
 </div>
 
 ---
 
-## 🌐 Projetos
-
-- 🎮 [JungleGG](https://github.com/Miguel-Wanzeler/JungleGG)
-- 🍕 [Pizzaria API](https://github.com/Miguel-Wanzeler/pizzaria-api)
-- 🔗 [Devtree](https://github.com/Miguel-Wanzeler/Devtree)
-- 🌐 [Meu portfólio](https://github.com/Miguel-Wanzeler/meu_portfolio)
-
----
-
-## 📫 Contato
-
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Miguel%20Wanzeler-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-wanzeler/)
-[![GitHub](https://img.shields.io/badge/GitHub-Miguel--Wanzeler-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Miguel-Wanzeler)
-[![Email](https://img.shields.io/badge/E--mail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contatomiguelwanzeler@gmail.com)
+### Vamos trabalhar juntos? ✦
+
+Tem uma vaga ou um problema para resolver? [contatomiguelwanzeler@gmail.com](mailto:contatomiguelwanzeler@gmail.com) · [LinkedIn](https://www.linkedin.com/in/miguel-wanzeler/) · [Portfólio](https://miguel-wanzeler.github.io/meu_portfolio/)
+
+<sub>© 2026 Miguel Wanzeler · feito à mão no Rio de Janeiro</sub>
 
 </div>
