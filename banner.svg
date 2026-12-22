@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Miguel Wanzeler — desenvolvedor Python e dados">
+  <rect width="1200" height="360" fill="#0A0A0A"/>
+  <rect x="18" y="18" width="1164" height="324" rx="36" fill="none" stroke="#E7C48C" stroke-opacity="0.35" stroke-width="2"/>
+  <!-- círculo-sol terracota -->
+  <circle cx="1005" cy="180" r="118" fill="#B9542A"/>
+  <circle cx="1005" cy="180" r="148" fill="none" stroke="#E7C48C" stroke-opacity="0.5" stroke-width="2" stroke-dasharray="3 9"/>
+  <!-- órbita -->
+  <ellipse cx="1005" cy="180" rx="185" ry="62" fill="none" stroke="#F7ECD7" stroke-opacity="0.45" stroke-width="2" transform="rotate(-18 1005 180)"/>
+  <circle cx="845" cy="235" r="7" fill="#F7ECD7"/>
+  <!-- emoji do Miguel: cabelo cacheado, sorriso, cavanhaque -->
+  <g>
+    <circle cx="1005" cy="158" r="62" fill="#C68642"/>
+    <path d="M943 150c-8-52 24-88 62-88s70 36 62 88c-4 24-18 34-30 26-8-20-20-30-32-30s-24 10-32 30c-12 8-26-2-30-26z" fill="#14100D"/>
+    <circle cx="955" cy="92" r="20" fill="#14100D"/>
+    <circle cx="995" cy="76" r="23" fill="#14100D"/>
+    <circle cx="1038" cy="90" r="20" fill="#14100D"/>
+    <circle cx="1060" cy="122" r="17" fill="#14100D"/>
+    <circle cx="950" cy="124" r="17" fill="#14100D"/>
+    <circle cx="982" cy="158" r="7" fill="#14100D"/>
+    <circle cx="1028" cy="158" r="7" fill="#14100D"/>
+    <circle cx="984" cy="155" r="2.4" fill="#F7ECD7"/>
+    <circle cx="1030" cy="155" r="2.4" fill="#F7ECD7"/>
+    <path d="M982 186q23 20 46 0" fill="none" stroke="#14100D" stroke-width="7" stroke-linecap="round"/>
+    <path d="M988 206q17 12 34 0l-4 22q-13 8-26 0z" fill="#14100D"/>
+    <circle cx="958" cy="182" r="10" fill="#E8836B" opacity="0.65"/>
+    <circle cx="1052" cy="182" r="10" fill="#E8836B" opacity="0.65"/>
+    <path d="M940 292c8-42 34-62 65-62s57 20 65 62z" fill="#1B130D"/>
+    <path d="M993 238h24l-6 54h-12z" fill="#C66233"/>
+  </g>
+  <!-- starburst -->
+  <g transform="translate(88 78)" fill="#C66233">
+    <path d="M0-34 L7-10 L30-22 L14-2 L36 4 L14 10 L28 28 L6 16 L2 38 L-5 15 L-28 28 L-15 8 L-37 2 L-15-5 L-29-24 L-7-12 Z"/>
+  </g>
+  <g transform="translate(742 66) scale(0.55)" fill="#E7C48C">
+    <path d="M0-34 L7-10 L30-22 L14-2 L36 4 L14 10 L28 28 L6 16 L2 38 L-5 15 L-28 28 L-15 8 L-37 2 L-15-5 L-29-24 L-7-12 Z"/>
+  </g>
+  <path d="M700 286l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#F7ECD7"/>
+  <path d="M150 292l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#6E6F42"/>
+  <!-- texto -->
+  <text x="78" y="150" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" letter-spacing="6" fill="#E7C48C">DESENVOLVEDOR PYTHON &amp; DADOS</text>
+  <text x="72" y="238" font-family="'Arial Black', Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="1" fill="#F7ECD7">MIGUEL</text>
+  <text x="72" y="322" font-family="'Arial Black', Arial, sans-serif" font-size="92" font-weight="900" letter-spacing="1" fill="#C66233">WANZELER</text>
+</svg>
