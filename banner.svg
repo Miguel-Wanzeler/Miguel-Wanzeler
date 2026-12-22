@@ -7,26 +7,35 @@
   <!-- órbita -->
   <ellipse cx="1005" cy="180" rx="185" ry="62" fill="none" stroke="#F7ECD7" stroke-opacity="0.45" stroke-width="2" transform="rotate(-18 1005 180)"/>
   <circle cx="845" cy="235" r="7" fill="#F7ECD7"/>
-  <!-- emoji do Miguel: cabelo cacheado, sorriso, cavanhaque -->
-  <g>
-    <circle cx="1005" cy="158" r="62" fill="#C68642"/>
-    <path d="M943 150c-8-52 24-88 62-88s70 36 62 88c-4 24-18 34-30 26-8-20-20-30-32-30s-24 10-32 30c-12 8-26-2-30-26z" fill="#14100D"/>
-    <circle cx="955" cy="92" r="20" fill="#14100D"/>
-    <circle cx="995" cy="76" r="23" fill="#14100D"/>
-    <circle cx="1038" cy="90" r="20" fill="#14100D"/>
-    <circle cx="1060" cy="122" r="17" fill="#14100D"/>
-    <circle cx="950" cy="124" r="17" fill="#14100D"/>
-    <circle cx="982" cy="158" r="7" fill="#14100D"/>
-    <circle cx="1028" cy="158" r="7" fill="#14100D"/>
-    <circle cx="984" cy="155" r="2.4" fill="#F7ECD7"/>
-    <circle cx="1030" cy="155" r="2.4" fill="#F7ECD7"/>
-    <path d="M982 186q23 20 46 0" fill="none" stroke="#14100D" stroke-width="7" stroke-linecap="round"/>
-    <path d="M988 206q17 12 34 0l-4 22q-13 8-26 0z" fill="#14100D"/>
-    <circle cx="958" cy="182" r="10" fill="#E8836B" opacity="0.65"/>
-    <circle cx="1052" cy="182" r="10" fill="#E8836B" opacity="0.65"/>
-    <path d="M940 292c8-42 34-62 65-62s57 20 65 62z" fill="#1B130D"/>
-    <path d="M993 238h24l-6 54h-12z" fill="#C66233"/>
-  </g>
+  <!-- emoji do Miguel: boneco simples, cabelo cacheado limpo -->
+  <g transform="translate(890 38) scale(0.64)">
+        <path d="M70 430c8-72 48-112 110-112s102 40 110 112z" fill="#17120E"/>
+        <path d="M70 430c8-72 48-112 110-112s102 40 110 112" fill="none" stroke="#F3E5C8" stroke-width="7" stroke-linecap="round"/>
+        <path d="M148 330h64l-32 48z" fill="#F3E5C8"/>
+        <path d="M171 356h18l-4 58h-10z" fill="#C05A2E"/><path d="M171 356h18l9 18-18 12-18-12z" fill="#D97742"/>
+        <rect x="155" y="282" width="50" height="58" rx="20" fill="#9A683F"/>
+        <circle cx="82" cy="196" r="24" fill="#B07A4F"/><circle cx="278" cy="196" r="24" fill="#B07A4F"/>
+        <ellipse cx="180" cy="190" rx="104" ry="112" fill="#B07A4F"/>
+        <!-- cabelo preso: coque cacheado alto e volumoso, laterais limpas, testa livre -->
+        <g fill="#0D0B09">
+          <circle cx="180" cy="44" r="42"/>
+          <circle cx="146" cy="58" r="30"/><circle cx="214" cy="58" r="30"/>
+          <circle cx="158" cy="26" r="28"/><circle cx="202" cy="26" r="28"/>
+          <circle cx="180" cy="18" r="30"/>
+        </g>
+        <g fill="none" stroke="#3A2A1C" stroke-width="6" stroke-linecap="round" opacity=".85">
+          <path d="M150 42q14-16 30-6"/><path d="M182 22q18 2 22 18"/><path d="M146 66q16 10 32 2"/><path d="M188 62q18 6 28-8"/>
+        </g>
+        <path d="M76 168C72 96 116 62 180 62c64 0 108 34 104 106-30-30-62-42-104-42S106 138 76 168z" fill="#0D0B09"/>
+        <path d="M96 132q42-34 84-34t84 34" fill="none" stroke="#3A2A1C" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+        <ellipse cx="137" cy="198" rx="13" ry="18" fill="#17100B"/><ellipse cx="224" cy="198" rx="13" ry="18" fill="#17100B"/>
+        <circle cx="142" cy="191" r="4.5" fill="#fff"/><circle cx="229" cy="191" r="4.5" fill="#fff"/>
+        <path d="M116 168q20-12 42-2M204 166q21-10 42 2" fill="none" stroke="#17100B" stroke-width="8" stroke-linecap="round"/>
+        <path d="M181 204q10 18-4 27" fill="none" stroke="#8A5A33" stroke-width="7" stroke-linecap="round"/>
+        <ellipse cx="112" cy="240" rx="22" ry="12" fill="#D97742" opacity=".55"/><ellipse cx="250" cy="240" rx="22" ry="12" fill="#D97742" opacity=".55"/>
+        <path d="M143 252q37 34 76 0" fill="none" stroke="#17100B" stroke-width="9" stroke-linecap="round"/>
+        <path d="M158 282q22 18 45 0l-6 34q-16 10-33 0z" fill="#0D0B09"/>
+      </g>
   <!-- starburst -->
   <g transform="translate(88 78)" fill="#C66233">
     <path d="M0-34 L7-10 L30-22 L14-2 L36 4 L14 10 L28 28 L6 16 L2 38 L-5 15 L-28 28 L-15 8 L-37 2 L-15-5 L-29-24 L-7-12 Z"/>
